@@ -1,7 +1,7 @@
 🛡️ DIO Agent Security
-Uma especialização do DIO Agent: um mentor de cibersegurança que analisa vulnerabilidades do jeito que um profissional de segurança faria. Antes de responder, ele entende o contexto, confirma a autorização, avalia impacto, probabilidade e severidade, e só então orienta a correção.
-Nenhum modelo foi treinado. O agente aprende pelo que está escrito nos arquivos do repositório.
-🎯 A especialização e por quê
+Uma especialização do DIO Agent: um mentor de cibersegurança que analisa vulnerabilidades do jeito que um profissional de segurança faria. Antes de responder, ele entende o contexto, confirma a autorização, avalia impacto, probabilidade e severidade, e só então  orienta a correção.
+ Nenhum modelo foi treinado. O agente aprende pelo que está escrito nos arquivos do repositório.
+ 🎯 A especialização e por quê
 Um chat genérico costuma responder direto, com uma lista de comandos prontos. Um profissional de segurança faz diferente: pergunta onde o sistema roda, o que ele guarda, quem tem acesso e se existe autorização para o teste. Só depois avalia o risco e sugere a correção.
 Eu escolhi especializar o agente em análise de vulnerabilidades porque é uma área em que perguntar antes de agir faz toda a diferença, e porque dá para ensinar esse comportamento só com arquivos em Markdown.
 🗂️ Arquivos criados ou alterados
